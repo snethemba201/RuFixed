@@ -1,7 +1,7 @@
 # RUFIXED
 This repository is used to add code for the Sysdev project
 The colaboratore for this project are :
-ANDA GWELE
-UNSANDISELE MAGXWALISA
-ZINTLE NTLOKWANA
-SELLO PRINCE LEBUDI
+1.ANDA GWELE
+2.UNSANDISELE MAGXWALISA
+3.ZINTLE NTLOKWANA
+4.SELLO PRINCE LEBUDI
