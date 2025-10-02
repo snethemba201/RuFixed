@@ -6,6 +6,7 @@ The colaboratore for this project are :
 2.UNSANDISELE MAGXWALISA
 3.ZINTLE NTLOKWANA
 4.SELLO PRINCE LEBUDI
+5.SHABANGU SNETHEMBA
 
 This project is intended to fix the issue with maintenance tickets being resolved at a slow rate at rhodes university,
 The main functionalities that the project was aiming to satisfy was:
